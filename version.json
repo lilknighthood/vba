@@ -1,9 +1,9 @@
 {
-  "latest_version": "4.2.1",
+  "latest_version": "4.2.2",
   "win64": {
-    "url": "https://github.com/lilknighthood/vba/releases/download/v4.2.1/PDF_MANAGER_kog.vn.exe",
-    "sha256": "c6f751b8557309d578314a61dcc2345731e38bfd0399a490e58b3971a37f5a85",
-    "size": 33060528,
-    "exe_sha256": "c6f751b8557309d578314a61dcc2345731e38bfd0399a490e58b3971a37f5a85"
+    "url": "https://github.com/lilknighthood/vba/releases/download/v4.2.2/PDF_MANAGER_kog.vn.exe",
+    "sha256": "7de48c5a46ab1ccc37e0b481a489d3e89288d2e5e8ac1dd0359a5dd20ca7f62d",
+    "size": 35033092,
+    "exe_sha256": "7de48c5a46ab1ccc37e0b481a489d3e89288d2e5e8ac1dd0359a5dd20ca7f62d"
   }
 }
