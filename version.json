@@ -1,9 +1,15 @@
 {
-  "latest_version": "4.3.1",
+  "latest_version": "4.4.0",
+  "changelog": [
+    "Hiển thị nhật ký thay đổi (Changelog) ngay trên cửa sổ thông báo cập nhật",
+    "Thêm chức năng Nén PDF giảm dung lượng hàng loạt (giữ nguyên độ nét chữ vector)",
+    "Thêm chức năng Tạo trang / Tệp PDF mới từ Trang trắng, Clipboard (Ctrl+V), Hình ảnh và Văn bản",
+    "Khắc phục lỗi mở trang 1/0 trên các file có cây trang tham chiếu gián tiếp"
+  ],
   "win64": {
-    "url": "https://github.com/lilknighthood/vba/releases/download/v4.3.1/PDF_MANAGER_kog.vn.exe",
-    "sha256": "001ad58a33888eaf81591d3e1c0da6886167b475aaca81420dd2c838f3d7f761",
-    "size": 35093142,
-    "exe_sha256": "001ad58a33888eaf81591d3e1c0da6886167b475aaca81420dd2c838f3d7f761"
+    "url": "https://github.com/lilknighthood/vba/releases/download/v4.4.0/PDF_MANAGER_kog.vn.exe",
+    "sha256": "827cb098bed09bbc6e52b24f90fa727c053b5a9b361c9b66b35eb39987ce548a",
+    "size": 35607407,
+    "exe_sha256": "827cb098bed09bbc6e52b24f90fa727c053b5a9b361c9b66b35eb39987ce548a"
   }
 }
