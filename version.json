@@ -1,15 +1,16 @@
 {
-  "latest_version": "4.4.0",
+  "latest_version": "4.5.0",
+  "release_date": "2026-12-18",
   "changelog": [
-    "Hiển thị nhật ký thay đổi (Changelog) ngay trên cửa sổ thông báo cập nhật",
-    "Thêm chức năng Nén PDF giảm dung lượng hàng loạt (giữ nguyên độ nét chữ vector)",
-    "Thêm chức năng Tạo trang / Tệp PDF mới từ Trang trắng, Clipboard (Ctrl+V), Hình ảnh và Văn bản",
-    "Khắc phục lỗi mở trang 1/0 trên các file có cây trang tham chiếu gián tiếp"
+    "Thêm phím tắt toàn cục Ctrl+N để tạo trang hoặc tệp PDF mới nhanh từ mọi tab",
+    "Phát triển bảng công cụ Chỉnh sửa một PDF: sửa đổi trang nhanh (xoay, chèn, xóa, trích xuất trang)",
+    "Thêm trực tiếp Văn bản tiếng Việt, Hình ảnh / chữ ký (hỗ trợ nền trong suốt & Clipboard) và Liên kết Web / nội bộ lên trang PDF",
+    "Bổ sung Đầu trang & Chân trang, Hình mờ (Watermark), Đánh số Bates, Màu nền trang và Đính kèm tệp vào PDF"
   ],
-  "win64": {
-    "url": "https://github.com/lilknighthood/vba/releases/download/v4.4.0/PDF_MANAGER_kog.vn.exe",
-    "sha256": "827cb098bed09bbc6e52b24f90fa727c053b5a9b361c9b66b35eb39987ce548a",
-    "size": 35607407,
-    "exe_sha256": "827cb098bed09bbc6e52b24f90fa727c053b5a9b361c9b66b35eb39987ce548a"
+  "windows_x64": {
+    "url": "https://github.com/lilknighthood/vba/releases/download/v4.5.0/PDF_MANAGER_kog.vn.zip",
+    "sha256": "2d71fc896745e7124525a10a5269780a38b36b9e699777fc2214866bb5fa5adf",
+    "exe_sha256": "06372765e0294b3e9792323b729b7051271a46049053fdb4c9384519c9324e6a",
+    "size": 12057520
   }
 }
