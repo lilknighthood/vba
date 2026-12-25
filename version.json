@@ -1,14 +1,13 @@
 {
-  "latest_version": "4.6.2",
+  "latest_version": "4.6.3",
   "release_date": "2026-12-25",
   "changelog": [
-    "Gộp toàn bộ thanh công cụ đọc, zoom, xoay, chỉnh sửa, lưu/in và chuyển đổi lên cùng 1 hàng duy nhất gọn gàng",
-    "Đưa danh sách các file PDF đang mở xuống thành 1 hàng riêng toàn chiều ngang ngay bên dưới thanh công cụ"
+    "Thanh preview trang nhỏ bên trái tự động cuộn mượt đi theo trang đang xem khi cuộn sâu xuống hoặc chuyển trang"
   ],
   "windows_x64": {
-    "url": "https://github.com/lilknighthood/vba/releases/download/v4.6.2/PDF_MANAGER_kog.vn.zip",
-    "sha256": "81d4df5341584cf926e70443d76aca2d8127885a18042b2f5e3828a1fdb1ef9a",
-    "exe_sha256": "70c3808a4f738a380f3d6576bade16cecb6d3815535c4bd257d2f47109fdabdd",
-    "size": 12350475
+    "url": "https://github.com/lilknighthood/vba/releases/download/v4.6.3/PDF_MANAGER_kog.vn.zip",
+    "sha256": "218f93dce6078605b8b2f9bdc4396ba91c083cd5bc9e1593b258d19436475b58",
+    "exe_sha256": "d7e8d0c2315b7272124c3fc2d177d316c03c402ed122537819fcfc86d179a672",
+    "size": 12351516
   }
 }
