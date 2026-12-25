@@ -1,13 +1,15 @@
 {
-  "latest_version": "4.6.3",
+  "latest_version": "4.6.4",
   "release_date": "2026-12-25",
   "changelog": [
-    "Thanh preview trang nhỏ bên trái tự động cuộn mượt đi theo trang đang xem khi cuộn sâu xuống hoặc chuyển trang"
+    "Sửa lỗi không hiển thị Nhật ký thay đổi trong popup cập nhật (hỗ trợ cả khóa win64 và windows_x64 trong version.json)",
+    "Ưu tiên ghép mô tả chi tiết từ version.json khi GitHub Release chỉ ghi số phiên bản",
+    "Thanh preview trang nhỏ bên trái tự động cuộn mượt đi theo trang đang xem"
   ],
-  "windows_x64": {
-    "url": "https://github.com/lilknighthood/vba/releases/download/v4.6.3/PDF_MANAGER_kog.vn.zip",
-    "sha256": "218f93dce6078605b8b2f9bdc4396ba91c083cd5bc9e1593b258d19436475b58",
-    "exe_sha256": "d7e8d0c2315b7272124c3fc2d177d316c03c402ed122537819fcfc86d179a672",
-    "size": 12351516
+  "win64": {
+    "url": "https://github.com/lilknighthood/vba/releases/download/v4.6.4/PDF_MANAGER_kog.vn.zip",
+    "sha256": "079bd22583b2e10510224f3ac82c3c645a5a18f506b00c88fa9ec377b3adf2b2",
+    "exe_sha256": "a08ceae84d6021e155f5bc6ee832169ac87befac0b6655d2a75a39f7204ecc72",
+    "size": 12352710
   }
 }
