@@ -1,16 +1,16 @@
 {
-  "latest_version": "4.5.0",
-  "release_date": "2026-12-18",
+  "latest_version": "4.6.0",
+  "release_date": "2026-12-25",
   "changelog": [
-    "Thêm phím tắt toàn cục Ctrl+N để tạo trang hoặc tệp PDF mới nhanh từ mọi tab",
-    "Phát triển bảng công cụ Chỉnh sửa một PDF: sửa đổi trang nhanh (xoay, chèn, xóa, trích xuất trang)",
-    "Thêm trực tiếp Văn bản tiếng Việt, Hình ảnh / chữ ký (hỗ trợ nền trong suốt & Clipboard) và Liên kết Web / nội bộ lên trang PDF",
-    "Bổ sung Đầu trang & Chân trang, Hình mờ (Watermark), Đánh số Bates, Màu nền trang và Đính kèm tệp vào PDF"
+    "Khắc phục triệt để lỗi mở chậm / treo ứng dụng khi mở file PDF nặng hàng trăm MB nhờ truyền nhị phân ArrayBuffer, đọc phân đoạn và render Direct2D siêu tốc",
+    "Thêm chức năng Chuyển đổi PDF sang Word (.docx) chỉnh sửa được trực tiếp đoạn văn và bảng biểu (hỗ trợ tự động OCR cho PDF scan)",
+    "Thêm chức năng Chuyển đổi PDF sang Excel (.xlsx) tách đúng ô, hàng, cột và kiểu số tiền/phần trăm để chỉnh sửa và tính hàm SUM ngay",
+    "Thêm chức năng Xuất PDF sang Hình ảnh (PNG / JPG 150–600 DPI, hỗ trợ ghép dọc thành 1 ảnh dài)"
   ],
   "windows_x64": {
-    "url": "https://github.com/lilknighthood/vba/releases/download/v4.5.0/PDF_MANAGER_kog.vn.zip",
-    "sha256": "2d71fc896745e7124525a10a5269780a38b36b9e699777fc2214866bb5fa5adf",
-    "exe_sha256": "06372765e0294b3e9792323b729b7051271a46049053fdb4c9384519c9324e6a",
-    "size": 12057520
+    "url": "https://github.com/lilknighthood/vba/releases/download/v4.6.0/PDF_MANAGER_kog.vn.zip",
+    "sha256": "634b71969fff04df77de4bb21a73102da25899f526d3483f7df7c10c3d17cf20",
+    "exe_sha256": "8b6bce8d8654ed7844a815b2a104109c418920e69c8ae3fd87cdbb6c190f543c",
+    "size": 12297210
   }
 }
