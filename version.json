@@ -1,16 +1,15 @@
 {
-  "latest_version": "4.6.0",
+  "latest_version": "4.6.1",
   "release_date": "2026-12-25",
   "changelog": [
-    "Khắc phục triệt để lỗi mở chậm / treo ứng dụng khi mở file PDF nặng hàng trăm MB nhờ truyền nhị phân ArrayBuffer, đọc phân đoạn và render Direct2D siêu tốc",
-    "Thêm chức năng Chuyển đổi PDF sang Word (.docx) chỉnh sửa được trực tiếp đoạn văn và bảng biểu (hỗ trợ tự động OCR cho PDF scan)",
-    "Thêm chức năng Chuyển đổi PDF sang Excel (.xlsx) tách đúng ô, hàng, cột và kiểu số tiền/phần trăm để chỉnh sửa và tính hàm SUM ngay",
-    "Thêm chức năng Xuất PDF sang Hình ảnh (PNG / JPG 150–600 DPI, hỗ trợ ghép dọc thành 1 ảnh dài)"
+    "Sửa triệt để lỗi gọi Word COM IDispatch giúp chuyển đổi PDF sang Word (.docx) giữ nguyên bố cục, bảng biểu, ảnh và định dạng chữ chỉnh sửa được ngay",
+    "Tự động trung chuyển file qua thư mục tạm khi chạy Word Reflow để tránh lỗi khóa file từ OneDrive/SharePoint/LAN",
+    "Nâng cấp bộ dựng OOXML .docx tích hợp: giữ chữ đậm/nghiêng xen kẽ, loại bỏ bảng giả do văn bản căn đều 2 bên, nối dòng ô bảng và nhúng lại hình ảnh/logo"
   ],
   "windows_x64": {
-    "url": "https://github.com/lilknighthood/vba/releases/download/v4.6.0/PDF_MANAGER_kog.vn.zip",
-    "sha256": "634b71969fff04df77de4bb21a73102da25899f526d3483f7df7c10c3d17cf20",
-    "exe_sha256": "8b6bce8d8654ed7844a815b2a104109c418920e69c8ae3fd87cdbb6c190f543c",
-    "size": 12297210
+    "url": "https://github.com/lilknighthood/vba/releases/download/v4.6.1/PDF_MANAGER_kog.vn.zip",
+    "sha256": "7153106d19ddb7c2c3925764e398252e78988d21691755f12397728986970bf0",
+    "exe_sha256": "302329c63ce83099287537628cc419ae7eba598fcbe55ed88e0e3900bc3e7488",
+    "size": 12350821
   }
 }
