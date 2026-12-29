@@ -1,15 +1,15 @@
 {
-  "latest_version": "4.6.4",
-  "release_date": "25/12/2026",
+  "latest_version": "5.1.1",
+  "release_date": "29/12/2026",
   "changelog": [
-    "Gộp 2 thanh công cụ đọc PDF về 1 hàng ngang duy nhất và đưa danh sách file đang mở xuống hàng riêng ngay bên dưới",
-    "Tự động cuộn thanh trang nhỏ (thumbnail) bên trái bám sát theo trang đang đọc khi cuộn tài liệu dài",
-    "Sửa lỗi hiển thị Nhật ký thay đổi khi kiểm tra cập nhật từ GitHub (hỗ trợ đồng thời khóa win64 và windows_x64)"
+    "Khôi phục hoàn toàn giao diện chuẩn và toàn bộ bộ tính năng đầy đủ của bản v4.6.4",
+    "Tự động cập nhật ngược về giao diện chuẩn cho tất cả các máy đã nâng cấp lên v5.0.0 / v5.1.0",
+    "Giữ trọn vẹn toàn bộ tính năng: Đọc PDF mượt, Sắp xếp & Chèn trang, Xóa nội dung nhạy cảm, Chỉnh sửa PDF 8 công cụ, Nén PDF, Tạo PDF 4 chế độ (Ctrl+N), Chuyển đổi Word/Excel/Ảnh và In ấn nâng cao (Ctrl+P)"
   ],
   "win64": {
-    "url": "https://github.com/lilknighthood/vba/releases/download/v4.6.4/PDF_MANAGER_kog.vn.exe",
-    "sha256": "a08ceae84d6021e155f5bc6ee832169ac87befac0b6655d2a75a39f7204ecc72",
-    "size": 37391701,
-    "exe_sha256": "a08ceae84d6021e155f5bc6ee832169ac87befac0b6655d2a75a39f7204ecc72"
+    "url": "https://github.com/lilknighthood/vba/releases/download/v5.1.1/PDF_MANAGER_kog.vn.exe",
+    "sha256": "df20ea5ad7b32e2cd418e9b15286f418ca6d4f3757e567cdb1b8c059ae9ece1d",
+    "size": 34787273,
+    "exe_sha256": "df20ea5ad7b32e2cd418e9b15286f418ca6d4f3757e567cdb1b8c059ae9ece1d"
   }
 }
