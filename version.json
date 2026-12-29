@@ -1,15 +1,15 @@
 {
-  "latest_version": "4.6.4",
-  "release_date": "2026-12-25",
+  "latest_version": "5.0.0",
+  "release_date": "2026-12-29",
   "changelog": [
-    "Sửa lỗi không hiển thị Nhật ký thay đổi trong popup cập nhật (hỗ trợ cả khóa win64 và windows_x64 trong version.json)",
-    "Ưu tiên ghép mô tả chi tiết từ version.json khi GitHub Release chỉ ghi số phiên bản",
-    "Thanh preview trang nhỏ bên trái tự động cuộn mượt đi theo trang đang xem"
+    "Chuyển đổi toàn bộ ứng dụng sang 100% thuần Rust Native (eframe/egui GPU OpenGL + Windows Direct2D), loại bỏ hoàn toàn WebView2",
+    "Dung lượng file thực thi giảm ~73% (chỉ còn 10.2 MB, 0 file .dll ngoài), khởi động tức thì và tiết kiệm RAM",
+    "Giữ đầy đủ 7 tab chức năng: Đọc & Xoay, Gộp PDF, Tách PDF, Nén PDF, Chuyển đổi (Word/Excel/Ảnh), In ấn hàng loạt và Tự động cập nhật"
   ],
   "win64": {
-    "url": "https://github.com/lilknighthood/vba/releases/download/v4.6.4/PDF_MANAGER_kog.vn.zip",
-    "sha256": "079bd22583b2e10510224f3ac82c3c645a5a18f506b00c88fa9ec377b3adf2b2",
-    "exe_sha256": "a08ceae84d6021e155f5bc6ee832169ac87befac0b6655d2a75a39f7204ecc72",
-    "size": 12352710
+    "url": "https://github.com/lilknighthood/vba/releases/download/v5.0.0/PDF_MANAGER_kog.vn.zip",
+    "sha256": "13dde82e1669b9eec87cbd24359b77d12042ac7c8a8ce351668e6f4638a99ba6",
+    "exe_sha256": "d958e5931fe1ce3a3df28ce110fc744a4801043182746f4f43ee2797cec9e5fb",
+    "size": 4853962
   }
 }
