@@ -8,8 +8,8 @@
   ],
   "win64": {
     "url": "https://github.com/lilknighthood/vba/releases/download/v5.0.0/PDF_MANAGER_kog.vn.exe",
-    "sha256": "13dde82e1669b9eec87cbd24359b77d12042ac7c8a8ce351668e6f4638a99ba6",
+    "sha256": "d958e5931fe1ce3a3df28ce110fc744a4801043182746f4f43ee2797cec9e5fb",
     "exe_sha256": "d958e5931fe1ce3a3df28ce110fc744a4801043182746f4f43ee2797cec9e5fb",
-    "size": 4853962
+    "size": 10176512
   }
 }
