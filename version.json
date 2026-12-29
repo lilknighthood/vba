@@ -1,16 +1,15 @@
 {
-  "latest_version": "5.1.0",
-  "release_date": "29/12/2026",
+  "latest_version": "4.6.4",
+  "release_date": "25/12/2026",
   "changelog": [
-    "Thiết kế lại toàn bộ giao diện 100% Pure Rust Native sắc nét: tích hợp phông chữ đậm tiếng Việt chuẩn và 39 biểu tượng vector chống vỡ font/ô vuông",
-    "Khắc phục triệt để nháy trắng khi Zoom, khóa cuộn thanh trang nhỏ bên trái và lệch trang khi Ctrl + Con lăn trên màn hình HiDPI",
-    "Khôi phục & nâng cấp đầy đủ: Tìm kiếm văn bản Ctrl+F (có dấu/không dấu + OCR), Sắp xếp & Chèn trang trực quan, Xóa nội dung nhạy cảm (Redaction 300 DPI) và 8 công cụ Chỉnh sửa PDF tương tác trực tiếp trên trang",
-    "Sửa lỗi chuyển đổi PDF sang Excel (.xlsx) và Word (.docx) nhờ bộ giải mã Unicode /ToUnicode thuần Rust, kèm Tạo PDF 4 chế độ (Ctrl+N) và Hộp thoại In ấn chuyên sâu (Ctrl+P)"
+    "Gộp 2 thanh công cụ đọc PDF về 1 hàng ngang duy nhất và đưa danh sách file đang mở xuống hàng riêng ngay bên dưới",
+    "Tự động cuộn thanh trang nhỏ (thumbnail) bên trái bám sát theo trang đang đọc khi cuộn tài liệu dài",
+    "Sửa lỗi hiển thị Nhật ký thay đổi khi kiểm tra cập nhật từ GitHub (hỗ trợ đồng thời khóa win64 và windows_x64)"
   ],
   "win64": {
-    "url": "https://github.com/lilknighthood/vba/releases/download/v5.1.0/PDF_MANAGER_kog.vn.exe",
-    "sha256": "e7ef70b470ede8786f14218e2764ef91063fd1ac0509da1dbfed99164169938a",
-    "size": 10810880,
-    "exe_sha256": "e7ef70b470ede8786f14218e2764ef91063fd1ac0509da1dbfed99164169938a"
+    "url": "https://github.com/lilknighthood/vba/releases/download/v4.6.4/PDF_MANAGER_kog.vn.exe",
+    "sha256": "a08ceae84d6021e155f5bc6ee832169ac87befac0b6655d2a75a39f7204ecc72",
+    "size": 37391701,
+    "exe_sha256": "a08ceae84d6021e155f5bc6ee832169ac87befac0b6655d2a75a39f7204ecc72"
   }
 }
