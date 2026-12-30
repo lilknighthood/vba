@@ -1,15 +1,15 @@
 {
-  "latest_version": "5.1.1",
-  "release_date": "29/12/2026",
+  "latest_version": "5.1.2",
+  "release_date": "30/12/2026",
   "changelog": [
-    "Khôi phục hoàn toàn giao diện chuẩn và toàn bộ bộ tính năng đầy đủ của bản v4.6.4",
-    "Tự động cập nhật ngược về giao diện chuẩn cho tất cả các máy đã nâng cấp lên v5.0.0 / v5.1.0",
-    "Giữ trọn vẹn toàn bộ tính năng: Đọc PDF mượt, Sắp xếp & Chèn trang, Xóa nội dung nhạy cảm, Chỉnh sửa PDF 8 công cụ, Nén PDF, Tạo PDF 4 chế độ (Ctrl+N), Chuyển đổi Word/Excel/Ảnh và In ấn nâng cao (Ctrl+P)"
+    "Khôi phục hoàn toàn giao diện chuẩn và toàn bộ bộ tính năng đầy đủ của bản v4.6.4 (nhúng trực tiếp gói giao diện vào file .exe)",
+    "Khắc phục lỗi không nạp được giao diện offline (localhost refused to connect) trên bản v5.1.1",
+    "Tự động cập nhật ngược về giao diện chuẩn cho tất cả các máy đang ở v5.0.0 / v5.1.0 / v5.1.1"
   ],
   "win64": {
-    "url": "https://github.com/lilknighthood/vba/releases/download/v5.1.1/PDF_MANAGER_kog.vn.exe",
-    "sha256": "df20ea5ad7b32e2cd418e9b15286f418ca6d4f3757e567cdb1b8c059ae9ece1d",
-    "size": 34787273,
-    "exe_sha256": "df20ea5ad7b32e2cd418e9b15286f418ca6d4f3757e567cdb1b8c059ae9ece1d"
+    "url": "https://github.com/lilknighthood/vba/releases/download/v5.1.2/PDF_MANAGER_kog.vn.exe",
+    "sha256": "9a9e67dcd3066966a4b6eb52efe92b528299c79208f07371a77e0ddc7d341c6c",
+    "size": 37390308,
+    "exe_sha256": "9a9e67dcd3066966a4b6eb52efe92b528299c79208f07371a77e0ddc7d341c6c"
   }
 }
